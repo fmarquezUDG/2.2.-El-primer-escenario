@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8c85f83ad352aab459607cb1479d3b66
+guid: 76c558e0a9bc32442b26bd4e2d42e928
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5609307360589900044
-    second: youtube_0
+      213: 4810488660336404380
+    second: pelota_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: youtube_0
+      name: pelota_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 75
-        width: 512
-        height: 361
+        x: 37
+        y: 45
+        width: 438
+        height: 422
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c09e1f7335348dd40800000000000000
-      internalID: 5609307360589900044
+      spriteID: c97656313f942c240800000000000000
+      internalID: 4810488660336404380
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      youtube_0: 5609307360589900044
+      pelota_0: 4810488660336404380
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

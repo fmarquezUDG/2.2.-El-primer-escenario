@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 61eb54fbab7fc0f40bb8e656b1d3484f
+guid: b2687ab384d843d44bbb89ecb3397995
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5028736056862254494
-    second: instagram_0
+      213: 4014919884230044690
+    second: "mu\xF1eca_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,12 +113,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: instagram_0
+      name: "mu\xF1eca_0"
       rect:
         serializedVersion: 2
-        x: 0
+        x: 27
         y: 0
-        width: 512
+        width: 458
         height: 512
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e952972ecc8a9c540800000000000000
-      internalID: 5028736056862254494
+      spriteID: 21c2f2ddc5cd7b730800000000000000
+      internalID: 4014919884230044690
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      instagram_0: 5028736056862254494
+      "mu\xF1eca_0": 4014919884230044690
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

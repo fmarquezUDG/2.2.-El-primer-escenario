@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a1822511de9c857478359731bab9fe2a
+guid: 9ee35b8c17a446c49845e9031bb4d24e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6242880846691980842
-    second: facebook_0
+      213: -3486615803527327004
+    second: peluche_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,12 +113,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: facebook_0
+      name: peluche_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 40
         y: 0
-        width: 512
+        width: 432
         height: 512
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a265a2acd0b23a650800000000000000
-      internalID: 6242880846691980842
+      spriteID: 4e29d7a466d0d9fc0800000000000000
+      internalID: -3486615803527327004
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      facebook_0: 6242880846691980842
+      peluche_0: -3486615803527327004
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

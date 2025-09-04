@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b07f24c27ec1ff447943882cbc3da2f6
+guid: 358999c3caca32447afa539ed6b96e84
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7580115675974981205
-    second: whatsapp_0
+      213: 2945857271401050646
+    second: siguiente_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: whatsapp_0
+      name: siguiente_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 512
-        height: 512
+        x: 11
+        y: 35
+        width: 490
+        height: 442
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ba9242134f40ec690800000000000000
-      internalID: -7580115675974981205
+      spriteID: 6127cdc9499c1e820800000000000000
+      internalID: 2945857271401050646
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      whatsapp_0: -7580115675974981205
+      siguiente_0: 2945857271401050646
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
